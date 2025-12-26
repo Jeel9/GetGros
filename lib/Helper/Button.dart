@@ -16,7 +16,7 @@ GestureDetector primaryButton(
       child: Center(
         child: Text(
           labelString,
-          style: MyTheme().textTheme.bodyText1?.copyWith(color: Colors.white),
+          style: MyTheme().textTheme.bodyLarge?.copyWith(color: Colors.white),
         ),
       ),
     ),
@@ -29,7 +29,7 @@ GestureDetector textButton(
     onTap: transitionFunc,
     child: Text(
       labelString,
-      style: MyTheme().textTheme.caption?.copyWith(
+      style: MyTheme().textTheme.bodySmall?.copyWith(
             color: MyTheme().primaryColor,
           ),
     ),

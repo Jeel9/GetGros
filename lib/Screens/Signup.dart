@@ -152,14 +152,14 @@ class Signup extends StatelessWidget {
       decoration: InputDecoration(
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(8),
-          borderSide: BorderSide(color: MyTheme().backgroundColor),
+          borderSide: BorderSide(color: MyTheme().canvasColor),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(8),
           borderSide: BorderSide(color: MyTheme().primaryColor),
         ),
         filled: true,
-        fillColor: MyTheme().backgroundColor,
+        fillColor: MyTheme().canvasColor,
         hintText: labelString,
         hintStyle: MyTheme().textTheme.bodyText1?.copyWith(color: Colors.grey),
       ),

@@ -18,7 +18,7 @@ class HomeBody extends ChangeNotifier {
   Widget homeTitles(String homeTitle) {
     return Text(
       homeTitle,
-      style: MyTheme().textTheme.headline3,
+      style: MyTheme().textTheme.displaySmall,
     );
   }
 
@@ -64,7 +64,7 @@ class HomeBody extends ChangeNotifier {
                     ),
                     Text(
                       snapshot.data[index].data()['name'],
-                      style: MyTheme().textTheme.bodyText2,
+                      style: MyTheme().textTheme.bodyMedium,
                     ),
                   ],
                 ),
@@ -211,7 +211,7 @@ class HomeBody extends ChangeNotifier {
                           padding: const EdgeInsets.symmetric(horizontal: 12),
                           child: Container(
                             height: 1,
-                            color: MyTheme().backgroundColor,
+                            color: MyTheme().canvasColor,
                           ),
                         ),
 

@@ -28,7 +28,7 @@ class _HomePageState extends State<HomePage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: MyTheme().backgroundColor,
+      backgroundColor: MyTheme().canvasColor,
       body: Column(
         children: [
           // Header Container

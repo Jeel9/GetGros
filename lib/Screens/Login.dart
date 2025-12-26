@@ -39,7 +39,7 @@ class Login extends StatelessWidget {
             color: Color(0xFF1A1A1A),
           ),
         ),
-        backgroundColor: MyTheme().backgroundColor,
+        backgroundColor: MyTheme().canvasColor,
         elevation: 0,
       ),
       body: Padding(
@@ -137,14 +137,14 @@ class Login extends StatelessWidget {
       decoration: InputDecoration(
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(8),
-          borderSide: BorderSide(color: MyTheme().backgroundColor),
+          borderSide: BorderSide(color: MyTheme().canvasColor),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(8),
           borderSide: BorderSide(color: MyTheme().primaryColor),
         ),
         filled: true,
-        fillColor: MyTheme().backgroundColor,
+        fillColor: MyTheme().canvasColor,
         hintText: labelString,
         hintStyle: MyTheme().textTheme.bodyText1?.copyWith(color: Colors.grey),
       ),

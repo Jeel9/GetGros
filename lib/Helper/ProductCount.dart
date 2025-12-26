@@ -64,7 +64,7 @@ class _ProductCountState extends State<ProductCount> {
                 ),
                 Text(
                   "$counter",
-                  style: MyTheme().textTheme.subtitle2,
+                  style: MyTheme().textTheme.titleSmall,
                 ),
                 const SizedBox(
                   width: 12,
