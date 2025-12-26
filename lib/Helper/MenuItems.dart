@@ -16,7 +16,7 @@ class MenuBody extends ChangeNotifier {
   Widget menuTitles(String homeTitle) {
     return Text(
       homeTitle,
-      style: MyTheme().textTheme.headline3,
+      style: MyTheme().textTheme.displaySmall,
     );
   }
 

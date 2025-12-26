@@ -26,7 +26,7 @@ class Headers extends ChangeNotifier {
             ),
             Text(
               finalAddress,
-              style: MyTheme().textTheme.headline3,
+              style: MyTheme().textTheme.displaySmall,
             ),
           ],
         ),
@@ -52,7 +52,7 @@ class Headers extends ChangeNotifier {
             child: Text(
               typename,
               style:
-                  MyTheme().textTheme.bodyText2?.copyWith(color: Colors.white),
+                  MyTheme().textTheme.bodyMedium?.copyWith(color: Colors.white),
             ),
           ),
         ),

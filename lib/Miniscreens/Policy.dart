@@ -27,7 +27,7 @@ class PrivacyPolicy extends StatelessWidget {
             color: Color(0xFF1A1A1A),
           ),
         ),
-        backgroundColor: MyTheme().backgroundColor,
+        backgroundColor: MyTheme().canvasColor,
         elevation: 0,
         title: Text(
           "Privacy Policy",

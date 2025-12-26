@@ -40,7 +40,7 @@ class _CartPageState extends State<CartPage> {
     return Scaffold(
       backgroundColor: MyTheme().scaffoldBackgroundColor,
       appBar: AppBar(
-        backgroundColor: MyTheme().backgroundColor,
+        backgroundColor: MyTheme().canvasColor,
         title: Text("My Cart", style: MyTheme().textTheme.headline3),
         leading: IconButton(
           onPressed: () {},
